@@ -1,8 +1,8 @@
 # Nomis - Selection analysis pipeline
 
-## 1. Population genomics
+## 1. Population genomics
 
-### 1.1 
+### 1.1 
 
 ## 2. Comparative genomics
 
