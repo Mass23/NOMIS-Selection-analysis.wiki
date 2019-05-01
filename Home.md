@@ -1,5 +1,17 @@
 # Introduction
-## Functional properties
+1. Create curated genes databases out of available data
+- List functional properties
+- Search available sequences
+- Manually curate the sequences to get high-quality alignments
+
+2. Find orthologues in the metagenomes
+- Run diamond to find orthologues
+- Manually curate the orthologues and align them to the reference database
+
+3. Search signs of positive selection
+- Run HyPhy aBSREL algorithm to find evidence for positive selection
+
+# Functional properties
 ### Sulfur:
 - soxAC
 
@@ -44,5 +56,5 @@ https://aem.asm.org/content/78/2/549#T2
   - Tryptophan
   - Cobalamin metabolism: metH, metE
 
-## Genes databases
+# Genes databases
 - Two databases per genes: one for the prokaryotes and one for the archaeas
