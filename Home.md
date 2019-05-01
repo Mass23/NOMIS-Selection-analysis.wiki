@@ -9,7 +9,7 @@
 - Manually curate the orthologues and align them to the reference database
 
 3. Search signs of positive selection
-- Run HyPhy aBSREL algorithm to find evidence for positive selection
+- Run HyPhy aBSREL algorithm to find evidence for positive selection on all the branches that lead to metagenome leaves
 
 # Functional properties
 ### Sulfur:
