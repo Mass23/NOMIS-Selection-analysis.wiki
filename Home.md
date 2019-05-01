@@ -27,6 +27,8 @@ Transcriptional regulators:
 - aceE, aceF
 - EPS production
 
+https://aem.asm.org/content/78/2/549#T2
+
 ### Photo/Heterotrophs interactions:
 
 - Carbohydrate-active enzymes (CAZymes):
